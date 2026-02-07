@@ -1,3 +1,12 @@
+import { Button } from "@heroui/button";
+
 export default function App() {
-  return <></>;
+  return (
+    <>
+      <h1 className="text-3xl font-bold underline">Hello world!</h1>
+      <Button variant="shadow" color="primary">
+        Clikc
+      </Button>
+    </>
+  );
 }
