@@ -1,6 +1,7 @@
 import Icon from "@/components/Icon";
 import type { Color } from "@/types";
 import type { Category } from "./types";
+import { ColorStyles } from "@/constants";
 
 interface TransactionDescriptionCellProps {
   description: string;
@@ -16,7 +17,9 @@ export const TransactionDescriptionCell = ({
   const iconId = categoryIcon[category];
   return (
     <div className="flex items-center gap-3">
-      <div className={`p-2 rounded-full bg-${color}-50 text-${color}-700`}>
+      <div
+        className={`p-2 rounded-full ${ColorStyles[color].bg} ${ColorStyles[color].text}`}
+      >
         <Icon size="sm" id={iconId} />
       </div>
       <div>
