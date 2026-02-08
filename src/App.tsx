@@ -1,12 +1,5 @@
-import { Button } from "@heroui/button";
+import MainLayout from "./app/layouts/MainLayout";
 
 export default function App() {
-  return (
-    <>
-      <h1 className="text-3xl font-bold underline">Hello world!</h1>
-      <Button variant="shadow" color="primary">
-        Clikc
-      </Button>
-    </>
-  );
+  return <MainLayout />;
 }
