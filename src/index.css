@@ -4,3 +4,91 @@
 /* Note: You may need to change the path to fit your project structure */
 @source './../node_modules/@heroui/theme/dist/**/*.{js,ts,tsx,jsx}';
 @custom-variant dark (&:is(.dark *));
+
+@layer utilities {
+  .no-scrollbar {
+    &::-webkit-scrollbar {
+      display: none;
+    }
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
+
+:root {
+  --color-flamingo-50: oklch(0.9733 0.0134 53.35);
+  --color-flamingo-100: oklch(0.9401 0.034 55.94);
+  --color-flamingo-200: oklch(0.8747 0.0681 52.16);
+  --color-flamingo-300: oklch(0.795 0.1164 48.68);
+  --color-flamingo-400: oklch(0.7065 0.1696 41.65);
+  --color-flamingo-500: oklch(0.6574 0.2008 37.1);
+  --color-flamingo-600: oklch(0.6014 0.2118 33.04);
+  --color-flamingo-700: oklch(0.5178 0.1875 31.25);
+  --color-flamingo-800: oklch(0.4424 0.1546 29.84);
+  --color-flamingo-900: oklch(0.3855 0.1259 30.09);
+  --color-flamingo-950: oklch(0.2511 0.0819 27.91);
+
+  --color-robins-egg-50: oklch(0.987 0.018 188.41);
+  --color-robins-egg-100: oklch(0.96 0.0577 189.58);
+  --color-robins-egg-200: oklch(0.9307 0.1047 189.57);
+  --color-robins-egg-300: oklch(0.9 0.1385 190.44);
+  --color-robins-egg-400: oklch(0.8431 0.1419 193.11);
+  --color-robins-egg-500: oklch(0.7709 0.131587 194.769);
+  --color-robins-egg-600: oklch(0.6405 0.1089 197.93);
+  --color-robins-egg-700: oklch(0.5418 0.0917 198.69);
+  --color-robins-egg-800: oklch(0.4551 0.0752 199.82);
+  --color-robins-egg-900: oklch(0.4004 0.0639 199.44);
+  --color-robins-egg-950: oklch(0.2787 0.047676 205.9686);
+}
+
+.dark {
+  --color-flamingo-50: oklch(0.2511 0.0819 27.91);
+  --color-flamingo-100: oklch(0.3855 0.1259 30.09);
+  --color-flamingo-200: oklch(0.4424 0.1546 29.84);
+  --color-flamingo-300: oklch(0.5178 0.1875 31.25);
+  --color-flamingo-400: oklch(0.6014 0.2118 33.04);
+  --color-flamingo-500: oklch(0.6574 0.2008 37.1);
+  --color-flamingo-600: oklch(0.7065 0.1696 41.65);
+  --color-flamingo-700: oklch(0.795 0.1164 48.68);
+  --color-flamingo-800: oklch(0.8747 0.0681 52.16);
+  --color-flamingo-900: oklch(0.9401 0.034 55.94);
+  --color-flamingo-950: oklch(0.9733 0.0134 53.35);
+
+  --color-robins-egg-50: oklch(0.2787 0.047676 205.9686);
+  --color-robins-egg-100: oklch(0.4004 0.0639 199.44);
+  --color-robins-egg-200: oklch(0.4551 0.0752 199.82);
+  --color-robins-egg-300: oklch(0.5418 0.0917 198.69);
+  --color-robins-egg-400: oklch(0.6405 0.1089 197.93);
+  --color-robins-egg-500: oklch(0.7709 0.131587 194.769);
+  --color-robins-egg-600: oklch(0.8431 0.1419 193.11);
+  --color-robins-egg-700: oklch(0.9 0.1385 190.44);
+  --color-robins-egg-800: oklch(0.9307 0.1047 189.57);
+  --color-robins-egg-900: oklch(0.96 0.0577 189.58);
+  --color-robins-egg-950: oklch(0.987 0.018 188.41);
+}
+
+@theme {
+  --color-flamingo-50: var(--color-flamingo-50);
+  --color-flamingo-100: var(--color-flamingo-100);
+  --color-flamingo-200: var(--color-flamingo-200);
+  --color-flamingo-300: var(--color-flamingo-300);
+  --color-flamingo-400: var(--color-flamingo-400);
+  --color-flamingo-500: var(--color-flamingo-500);
+  --color-flamingo-600: var(--color-flamingo-600);
+  --color-flamingo-700: var(--color-flamingo-700);
+  --color-flamingo-800: var(--color-flamingo-800);
+  --color-flamingo-900: var(--color-flamingo-900);
+  --color-flamingo-950: var(--color-flamingo-950);
+
+  --color-robins-egg-50: var(--color-robins-egg-50);
+  --color-robins-egg-100: var(--color-robins-egg-100);
+  --color-robins-egg-200: var(--color-robins-egg-200);
+  --color-robins-egg-300: var(--color-robins-egg-300);
+  --color-robins-egg-400: var(--color-robins-egg-400);
+  --color-robins-egg-500: var(--color-robins-egg-500);
+  --color-robins-egg-600: var(--color-robins-egg-600);
+  --color-robins-egg-700: var(--color-robins-egg-700);
+  --color-robins-egg-800: var(--color-robins-egg-800);
+  --color-robins-egg-900: var(--color-robins-egg-900);
+  --color-robins-egg-950: var(--color-robins-egg-950);
+}
