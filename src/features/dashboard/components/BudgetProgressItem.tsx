@@ -1,4 +1,4 @@
-import { ColorStyles } from "@/constants";
+import { COLOR_VARIANTS } from "@/constants";
 import type { Color } from "@/types";
 import { Progress } from "@heroui/progress";
 
@@ -21,7 +21,9 @@ export const BudgetProgressItem = ({
     <article className="flex flex-col gap-2">
       <div className="flex items-center justify-between">
         <div className="flex gap-2 items-center">
-          <div className={`w-3 h-3 p rounded-full ${ColorStyles[color].dot}`} />
+          <div
+            className={`w-3 h-3 p rounded-full ${COLOR_VARIANTS[color].accent}`}
+          />
           <span className="text-lg text-default-500 font-medium">{name}</span>
         </div>
         <span className="text-lg font-bold">

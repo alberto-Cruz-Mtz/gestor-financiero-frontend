@@ -1,5 +1,5 @@
 import Icon from "@/components/Icon";
-import { ColorStyles } from "@/constants";
+import { COLOR_VARIANTS } from "@/constants";
 import type { Color } from "@/types";
 import { Card, CardBody, CardHeader } from "@heroui/card";
 
@@ -39,12 +39,12 @@ export const MetricCard = ({
     <Card className="px-4 py-5 flex-1 w-full max-w-md">
       <CardHeader className="flex items-center justify-between">
         <div
-          className={`px-2 py-3 ${ColorStyles[color].bg} rounded-xl ${ColorStyles[color].text}`}
+          className={`px-2 py-3 ${COLOR_VARIANTS[color].background} rounded-xl ${COLOR_VARIANTS[color].foreground}`}
         >
           <Icon id={icon} />
         </div>
         <div
-          className={`p-1 ${ColorStyles[trendColor].bg} rounded-xl ${ColorStyles[trendColor].text}`}
+          className={`p-1 ${COLOR_VARIANTS[trendColor].background} rounded-xl ${COLOR_VARIANTS[trendColor].foreground}`}
         >
           <Icon id="icon-trending-up" size="sm" />
           <span className="font-bold"> + 5.2%</span>
