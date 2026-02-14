@@ -3,19 +3,22 @@ import { COLOR_VARIANTS } from "@/constants";
 import type { Color } from "@/types";
 import { Card, CardBody, CardHeader } from "@heroui/card";
 import { ActionButton } from "./ActionButton";
+import type { FundIcon } from "../constants";
 
 interface FundGlassmorphismCardProps {
-  color: Exclude<Color, "flamingo" | "robins-egg">;
+  icon?: FundIcon;
+  color: Color;
   amount: number;
   currency: string;
-  title: string;
+  name: string;
 }
 
 export const FundGlassmorphismCard = ({
+  icon = "icon-coin-b",
   amount,
   currency,
   color,
-  title,
+  name,
 }: FundGlassmorphismCardProps) => {
   const { background, foreground, gradient } = COLOR_VARIANTS[color];
 
@@ -35,10 +38,10 @@ export const FundGlassmorphismCard = ({
       />
       <CardHeader className="px-5 gap-4">
         <div className={`${background} ${foreground} p-2 rounded-full`}>
-          <Icon id="icon-coin-b" size="sm" />
+          <Icon id={icon} size="sm" />
         </div>
         <div>
-          <span className="font-medium">{title}</span>
+          <span className="font-medium">{name}</span>
           <h6 className="text-xl font-bold">
             ${amount} <span>{currency}</span>
           </h6>

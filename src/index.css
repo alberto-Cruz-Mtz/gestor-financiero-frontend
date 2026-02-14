@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
 @import "tailwindcss";
 
 @plugin './lib/hero.ts';
@@ -16,12 +18,15 @@
 }
 
 :root {
+  --color-flamingo: oklch(0.6574 0.2008 37.1);
+  --color-robins-egg: oklch(0.7709 0.131587 194.769);
+
   --color-flamingo-50: oklch(0.9733 0.0134 53.35);
   --color-flamingo-100: oklch(0.9401 0.034 55.94);
   --color-flamingo-200: oklch(0.8747 0.0681 52.16);
   --color-flamingo-300: oklch(0.795 0.1164 48.68);
   --color-flamingo-400: oklch(0.7065 0.1696 41.65);
-  --color-flamingo-500: oklch(0.6574 0.2008 37.1);
+  --color-flamingo-500: var(--color-flamingo);
   --color-flamingo-600: oklch(0.6014 0.2118 33.04);
   --color-flamingo-700: oklch(0.5178 0.1875 31.25);
   --color-flamingo-800: oklch(0.4424 0.1546 29.84);
@@ -33,15 +38,30 @@
   --color-robins-egg-200: oklch(0.9307 0.1047 189.57);
   --color-robins-egg-300: oklch(0.9 0.1385 190.44);
   --color-robins-egg-400: oklch(0.8431 0.1419 193.11);
-  --color-robins-egg-500: oklch(0.7709 0.131587 194.769);
+  --color-robins-egg-500: var(--color-robins-egg);
   --color-robins-egg-600: oklch(0.6405 0.1089 197.93);
   --color-robins-egg-700: oklch(0.5418 0.0917 198.69);
   --color-robins-egg-800: oklch(0.4551 0.0752 199.82);
   --color-robins-egg-900: oklch(0.4004 0.0639 199.44);
   --color-robins-egg-950: oklch(0.2787 0.047676 205.9686);
+
+  --color-chinese-black-50: oklch(0.975 0.0062 255.47);
+  --color-chinese-black-100: oklch(0.9473 0.0108 256.7);
+  --color-chinese-black-200: oklch(0.8858 0.0239 250.09);
+  --color-chinese-black-300: oklch(0.7868 0.0474 247.43);
+  --color-chinese-black-400: oklch(0.6679 0.0736 247.73);
+  --color-chinese-black-500: oklch(0.5747 0.0855 247.97);
+  --color-chinese-black-600: oklch(0.4922 0.0802 250.3);
+  --color-chinese-black-700: oklch(0.4261 0.0684 251.07);
+  --color-chinese-black-800: oklch(0.3827 0.0558 251.25);
+  --color-chinese-black-900: oklch(0.3471 0.0453 253.91);
+  --color-chinese-black-950: oklch(0.1891 0.0188 255.75);
 }
 
 .dark {
+  --color-flamingo: oklch(0.6574 0.2008 37.1);
+  --color-robins-egg: oklch(0.7709 0.131587 194.769);
+
   --color-flamingo-50: oklch(0.2511 0.0819 27.91);
   --color-flamingo-100: oklch(0.3855 0.1259 30.09);
   --color-flamingo-200: oklch(0.4424 0.1546 29.84);
@@ -65,9 +85,25 @@
   --color-robins-egg-800: oklch(0.9307 0.1047 189.57);
   --color-robins-egg-900: oklch(0.96 0.0577 189.58);
   --color-robins-egg-950: oklch(0.987 0.018 188.41);
+
+  --color-chinese-black-950: oklch(0.975 0.0062 255.47);
+  --color-chinese-black-900: oklch(0.9473 0.0108 256.7);
+  --color-chinese-black-800: oklch(0.8858 0.0239 250.09);
+  --color-chinese-black-700: oklch(0.7868 0.0474 247.43);
+  --color-chinese-black-600: oklch(0.6679 0.0736 247.73);
+  --color-chinese-black-500: oklch(0.5747 0.0855 247.97);
+  --color-chinese-black-400: oklch(0.4922 0.0802 250.3);
+  --color-chinese-black-300: oklch(0.4261 0.0684 251.07);
+  --color-chinese-black-200: oklch(0.3827 0.0558 251.25);
+  --color-chinese-black-100: oklch(0.3471 0.0453 253.91);
+  --color-chinese-black-50: oklch(0.1891 0.0188 255.75);
 }
 
 @theme {
+  --color-flamingo: var(--color-flamingo);
+  --color-robins-egg: var(--color-robins-egg);
+  --color-chinese-black: var(--color-chinese-black-500);
+
   --color-flamingo-50: var(--color-flamingo-50);
   --color-flamingo-100: var(--color-flamingo-100);
   --color-flamingo-200: var(--color-flamingo-200);
@@ -91,4 +127,18 @@
   --color-robins-egg-800: var(--color-robins-egg-800);
   --color-robins-egg-900: var(--color-robins-egg-900);
   --color-robins-egg-950: var(--color-robins-egg-950);
+
+  --color-chinese-black-50: var(--color-chinese-black-50);
+  --color-chinese-black-100: var(--color-chinese-black-100);
+  --color-chinese-black-200: var(--color-chinese-black-200);
+  --color-chinese-black-300: var(--color-chinese-black-300);
+  --color-chinese-black-400: var(--color-chinese-black-400);
+  --color-chinese-black-500: var(--color-chinese-black-500);
+  --color-chinese-black-600: var(--color-chinese-black-600);
+  --color-chinese-black-700: var(--color-chinese-black-700);
+  --color-chinese-black-800: var(--color-chinese-black-800);
+  --color-chinese-black-900: var(--color-chinese-black-900);
+  --color-chinese-black-950: var(--color-chinese-black-950);
+
+  --font-sans: "Plus Jakarta Sans", sans-serif;
 }

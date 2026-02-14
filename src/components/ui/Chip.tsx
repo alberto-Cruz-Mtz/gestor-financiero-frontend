@@ -8,6 +8,7 @@ export const Chip = extendVariants(HeroUIChip, {
     color: {
       flamingo: {},
       "robins-egg": {},
+      "chinese-black": {},
     },
     variant: {},
   },
@@ -35,6 +36,16 @@ export const Chip = extendVariants(HeroUIChip, {
       color: "robins-egg",
       variant: "bordered",
       class: "border-robins-egg-500 text-robins-egg-700",
+    },
+    {
+      color: "chinese-black",
+      variant: "solid",
+      class: "bg-chinese-black-500 text-white",
+    },
+    {
+      color: "chinese-black",
+      variant: "bordered",
+      class: "border-chinese-black-500 text-chinese-black-700",
     },
   ],
 });

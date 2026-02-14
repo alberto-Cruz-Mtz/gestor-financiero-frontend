@@ -83,6 +83,16 @@ export const COLOR_VARIANTS: Record<Color, ColorVariants> = {
     fill: "fill-robins-egg",
     gradient: "bg-gradient-to-r from-robins-egg-600 to-robins-egg-400",
   },
+  "chinese-black": {
+    background: "bg-chinese-black-50",
+    backgroundDark: "bg-chinese-black-900",
+    accent: "bg-chinese-black",
+    foregroundAccent: "text-chinese-black",
+    foreground: "text-chinese-black-700",
+    foregroundLight: "text-chinese-black-100",
+    fill: "fill-chinese-black",
+    gradient: "bg-gradient-to-r from-chinese-black-600 to-chinese-black-400",
+  },
   default: {
     background: "bg-default-50",
     backgroundDark: "bg-default-900",
