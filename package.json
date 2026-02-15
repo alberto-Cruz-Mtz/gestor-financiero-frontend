@@ -13,7 +13,9 @@
     "@heroui/button": "2.2.30",
     "@heroui/card": "2.2.27",
     "@heroui/chip": "2.2.24",
+    "@heroui/date-picker": "2.3.32",
     "@heroui/divider": "2.2.22",
+    "@heroui/dropdown": "2.3.31",
     "@heroui/input": "2.4.31",
     "@heroui/modal": "2.2.27",
     "@heroui/number-input": "2.0.21",
@@ -27,6 +29,7 @@
     "framer-motion": "12.33.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-router": "7.13.0",
     "tailwindcss": "4.1.18"
   },
   "devDependencies": {
