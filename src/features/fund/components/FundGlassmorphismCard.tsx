@@ -11,6 +11,8 @@ interface FundGlassmorphismCardProps {
   amount: number;
   currency: string;
   name: string;
+  disabled?: boolean;
+  hiddenActions?: boolean;
 }
 
 export const FundGlassmorphismCard = ({
@@ -19,6 +21,8 @@ export const FundGlassmorphismCard = ({
   currency,
   color,
   name,
+  disabled,
+  hiddenActions,
 }: FundGlassmorphismCardProps) => {
   const { background, foreground, gradient } = COLOR_VARIANTS[color];
 
@@ -47,17 +51,19 @@ export const FundGlassmorphismCard = ({
           </h6>
         </div>
       </CardHeader>
-      <CardBody className="flex-row items-center justify-between">
-        <ActionButton color={color} label="Depositar">
+      <CardBody
+        className={`flex-row items-center justify-between ${hiddenActions ? "hidden" : ""}`}
+      >
+        <ActionButton disabled={disabled} color={color} label="Depositar">
           <Icon size="sm" id="icon-arrow-down-left" />
         </ActionButton>
-        <ActionButton color={color} label="Transferir">
+        <ActionButton disabled={disabled} color={color} label="Transferir">
           <Icon size="sm" id="icon-arrow-up-right" />
         </ActionButton>
-        <ActionButton color={color} label="Historial">
+        <ActionButton disabled={disabled} color={color} label="Historial">
           <Icon size="sm" id="icon-clipboard" />
         </ActionButton>
-        <ActionButton color={color} label="Editar">
+        <ActionButton disabled={disabled} color={color} label="Editar">
           <Icon size="sm" id="icon-edit" />
         </ActionButton>
       </CardBody>

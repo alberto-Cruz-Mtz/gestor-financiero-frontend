@@ -7,6 +7,7 @@ interface ActionButtonProps {
   label?: string;
   color: Color;
   onPress?: () => void;
+  disabled?: boolean;
 }
 
 export const ActionButton = ({
@@ -14,6 +15,7 @@ export const ActionButton = ({
   label,
   color,
   onPress,
+  disabled,
 }: ActionButtonProps) => {
   return (
     <div className="flex flex-col items-center gap-3 hover:bg-white/10 transition-all duration-300">
@@ -23,6 +25,7 @@ export const ActionButton = ({
         variant="flat"
         color={color}
         isIconOnly
+        isDisabled={disabled}
       >
         {children}
       </Button>
