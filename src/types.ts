@@ -1,15 +1,14 @@
 import type { FundIcon } from "./features/fund/constants";
 
-export type Color =
+export type HeroUIColor =
   | "primary"
   | "secondary"
   | "success"
   | "danger"
   | "warning"
-  | "default"
-  | "flamingo"
-  | "robins-egg"
-  | "chinese-black";
+  | "default";
+
+export type Color = HeroUIColor | "flamingo" | "robins-egg" | "chinese-black";
 
 export interface Fund {
   id?: string;
