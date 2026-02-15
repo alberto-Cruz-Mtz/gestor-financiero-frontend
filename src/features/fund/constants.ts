@@ -17,7 +17,8 @@ export type FundIcon =
   | "icon-aeroplane"
   | "icon-rocket"
   | "icon-gift"
-  | "icon-coin-b";
+  | "icon-coin-b"
+  | "icon-question";
 
 export const ICONS_FUND_TYPE: Column<FundIcon>[] = [
   { key: "icon-payments", label: "payments" },
