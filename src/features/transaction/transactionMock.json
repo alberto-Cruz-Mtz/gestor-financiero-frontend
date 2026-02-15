@@ -1,0 +1,312 @@
+[
+  {
+    "id": "5b742f80c-7457-4bca-8579-2079930f06be",
+    "title": "Sueldo mensual",
+    "amount": 500000.0,
+    "concept": "Salario",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "success",
+    "createdAt": "2024-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "33beadc6-83bb-41a5-94e7-4fc0ad8e17dc",
+    "title": "Compra en supermercado",
+    "amount": 15750.5,
+    "concept": "Alimentos y bebidas",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "danger",
+    "createdAt": "2024-01-15T14:30:00.000Z"
+  },
+  {
+    "id": "874616c0-d80c-4e3d-bb51-e83a8fdfef7c",
+    "title": "Netflix",
+    "amount": 2990.0,
+    "concept": "Entretenimiento",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "secondary",
+    "createdAt": "2024-01-10T08:15:00.000Z"
+  },
+  {
+    "id": "29c039b2-d279-4a97-a597-b4987e822655",
+    "title": "Freelance proyecto web",
+    "amount": 120000.0,
+    "concept": "Trabajo independiente",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-20T16:45:00.000Z"
+  },
+  {
+    "id": "18db3a07-4d4f-49de-a5f0-f495dc1a467b",
+    "title": "Alquiler departamento",
+    "amount": 180000.0,
+    "concept": "Vivienda",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "warning",
+    "createdAt": "2024-01-05T10:00:00.000Z"
+  },
+  {
+    "id": "77c5fd08-722d-47ae-ae6c-422ed51e5019",
+    "title": "Carga SUBE",
+    "amount": 5000.0,
+    "concept": "Transporte",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "warning",
+    "createdAt": "2024-01-08T07:20:00.000Z"
+  },
+  {
+    "id": "fc1486cf-d822-4814-bf99-93cbaba2c34b",
+    "title": "Venta de notebook vieja",
+    "amount": 85000.0,
+    "concept": "Venta de artículos",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "default",
+    "createdAt": "2024-01-12T15:30:00.000Z"
+  },
+  {
+    "id": "9b573f51-c30e-46f1-9794-df6c0e7939e7",
+    "title": "Farmacia",
+    "amount": 8500.0,
+    "concept": "Salud",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "danger",
+    "createdAt": "2024-01-18T11:45:00.000Z"
+  },
+  {
+    "id": "1c4a149a-9fe5-42da-961b-346d8d4bc0d7",
+    "title": "Spotify Premium",
+    "amount": 1499.0,
+    "concept": "Entretenimiento",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "secondary",
+    "createdAt": "2024-01-11T09:00:00.000Z"
+  },
+  {
+    "id": "a8741cd0-d405-4566-9971-1356e76c00be",
+    "title": "Gimnasio",
+    "amount": 12000.0,
+    "concept": "Deportes y bienestar",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-03T18:00:00.000Z"
+  },
+  {
+    "id": "c0719a4b-7c1c-4245-b1af-a3bfff25eb43",
+    "title": "Cena con amigos",
+    "amount": 25000.0,
+    "concept": "Comidas fuera",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "danger",
+    "createdAt": "2024-01-22T21:30:00.000Z"
+  },
+  {
+    "id": "940c47a3-af26-49fa-9927-af5c18166e38",
+    "title": "Reembolso seguro",
+    "amount": 15000.0,
+    "concept": "Reembolsos",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "success",
+    "createdAt": "2024-01-14T12:00:00.000Z"
+  },
+  {
+    "id": "14cf7f41-9255-4fc2-ad8a-079e2ade1046",
+    "title": "Luz y gas",
+    "amount": 18500.0,
+    "concept": "Servicios",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "warning",
+    "createdAt": "2024-01-06T10:30:00.000Z"
+  },
+  {
+    "id": "3657be3c-87a2-495e-b7b1-e5e812c7cf82",
+    "title": "Regalo cumpleaños",
+    "amount": 12000.0,
+    "concept": "Regalos",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "icon-question",
+    "createdAt": "2024-01-19T16:00:00.000Z"
+  },
+  {
+    "id": "06523ba6-a697-4061-b9c6-37ad3d20112a",
+    "title": "Bono extra trabajo",
+    "amount": 75000.0,
+    "concept": "Bonos",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "icon-question",
+    "createdAt": "2024-01-25T10:00:00.000Z"
+  },
+  {
+    "id": "1c1ff49f-051f-44d3-812b-e302087aec9f",
+    "title": "Internet fibra óptica",
+    "amount": 9500.0,
+    "concept": "Servicios",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-07T09:00:00.000Z"
+  },
+  {
+    "id": "9c63eb3e-351b-4850-815b-56cc493f6dc5",
+    "title": "Desayuno en cafetería",
+    "amount": 3500.0,
+    "concept": "Comidas fuera",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "default",
+    "createdAt": "2024-01-15T08:00:00.000Z"
+  },
+  {
+    "id": "54f924bb4-9ae4-47de-8d77-73e5902a730",
+    "title": "Uber al centro",
+    "amount": 2800.0,
+    "concept": "Transporte",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "default",
+    "createdAt": "2024-01-15T10:15:00.000Z"
+  },
+  {
+    "id": "5f5d0611-6bd7-4b87-8af2-32d1ef38201d",
+    "title": "Cobro de dividendos",
+    "amount": 45000.0,
+    "concept": "Inversiones",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "success",
+    "createdAt": "2024-01-10T11:00:00.000Z"
+  },
+  {
+    "id": "b1d2eb84-437f-4242-876b-4b36e5d2079f",
+    "title": "Amazon Prime",
+    "amount": 1990.0,
+    "concept": "Entretenimiento",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "secondary",
+    "createdAt": "2024-01-10T14:00:00.000Z"
+  },
+  {
+    "id": "164b0980-cf5b-4877-81c3-d58de9b89c7f",
+    "title": "Corte de pelo",
+    "amount": 6000.0,
+    "concept": "Cuidado personal",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-20T15:30:00.000Z"
+  },
+  {
+    "id": "a667cfdb-de12-4308-843a-d8a8441f33fb",
+    "title": "Ropa deportiva",
+    "amount": 28000.0,
+    "concept": "Indumentaria",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-20T18:00:00.000Z"
+  },
+  {
+    "id": "12aebbac-37d0-40ee-9ef5-920ac1da63b1",
+    "title": "Venta de libros usados",
+    "amount": 8500.0,
+    "concept": "Venta de artículos",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-05T13:00:00.000Z"
+  },
+  {
+    "id": "45daa75d-a4cb-4bbb-8496-321122714d7c",
+    "title": "Veterinario",
+    "amount": 15000.0,
+    "concept": "Mascotas",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "warning",
+    "createdAt": "2024-01-05T16:30:00.000Z"
+  },
+  {
+    "id": "83381deb-a3ec-4925-ac59-d9886509a2db",
+    "title": "Carga nafta",
+    "amount": 12000.0,
+    "concept": "Transporte",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "danger",
+    "createdAt": "2024-01-08T12:00:00.000Z"
+  },
+  {
+    "id": "24387a62-80ad-4d34-be12-46ab963630cf",
+    "title": "Lavadero auto",
+    "amount": 4500.0,
+    "concept": "Mantenimiento",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-08T17:00:00.000Z"
+  },
+  {
+    "id": "bce27894-2d82-45b2-ae92-5811b14d7fea",
+    "title": "Clases de inglés",
+    "amount": 25000.0,
+    "concept": "Educación",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "secondary",
+    "createdAt": "2024-01-12T18:30:00.000Z"
+  },
+  {
+    "id": "16ac466b-7a8a-44a2-bf73-49aa8343bba5",
+    "title": "Pizza delivery",
+    "amount": 8900.0,
+    "concept": "Comidas fuera",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "danger",
+    "createdAt": "2024-01-12T21:00:00.000Z"
+  },
+  {
+    "id": "f24868a6-81d4-484d-8963-f22bdffd0cfe",
+    "title": "Propina extra",
+    "amount": 30000.0,
+    "concept": "Bonos",
+    "type": "income",
+    "icon": "icon-question",
+    "color": "success",
+    "createdAt": "2024-01-18T14:00:00.000Z"
+  },
+  {
+    "id": "ce4709f8-0faf-43d3-bfda-cbe2cd55d437",
+    "title": "Medicamentos",
+    "amount": 12500.0,
+    "concept": "Salud",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "danger",
+    "createdAt": "2024-01-18T16:30:00.000Z"
+  },
+  {
+    "id": "a1dbc625-6e0a-4855-a9d5-14d6836b385d",
+    "title": "Seguro del auto",
+    "amount": 42000.0,
+    "concept": "Seguros",
+    "type": "expense",
+    "icon": "icon-question",
+    "color": "primary",
+    "createdAt": "2024-01-03T09:00:00.000Z"
+  }
+]
