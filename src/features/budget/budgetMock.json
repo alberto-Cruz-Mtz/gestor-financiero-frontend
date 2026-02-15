@@ -1,0 +1,46 @@
+[
+  {
+    "id": "322b26a4-b9cd-4f33-a4f1-453724006e62",
+    "icon": "icon-shopping-cart",
+    "title": "Alimentación",
+    "subtitle": "Supermercado y despensa mensual",
+    "spent": 5100,
+    "limit": 12000,
+    "color": "success",
+    "alert": true,
+    "alertMessage": "Gastos saludables por debajo del 50%"
+  },
+  {
+    "id": "a1c9e8f5-3b2d-4e7a-9f8b-1c2d3e4f5a6b",
+    "icon": "icon-delivery-truck",
+    "title": "Transporte",
+    "subtitle": "Gasolina, mantenimiento y peajes",
+    "spent": 5120,
+    "limit": 7500,
+    "color": "warning",
+    "alert": true,
+    "alertMessage": "ATENCIÓN: Has alcanzado un 68% de tu presupuesto"
+  },
+  {
+    "id": "f5a6b7c8-d9e0-4f1a-8b2c-3d4e5f6a7b8c",
+    "icon": "icon-compass",
+    "title": "Entretenimiento",
+    "subtitle": "Cine, streaming y salidas",
+    "spent": 9915,
+    "limit": 10423,
+    "color": "danger",
+    "alert": true,
+    "alertMessage": "Cuidado: estás a punto de exceder tu límite"
+  },
+  {
+    "id": "646a6f8c-c9bd-4786-9e98-38208f602293",
+    "icon": "icon-gem-stone",
+    "title": "Vivienda",
+    "subtitle": "Alquiler y servicios del hogar",
+    "spent": 15000,
+    "limit": 15000,
+    "color": "danger",
+    "alert": true,
+    "alertMessage": "¡Has alcanzado exactamente tu límite de vivienda! Considera ajustar tu presupuesto."
+  }
+]
