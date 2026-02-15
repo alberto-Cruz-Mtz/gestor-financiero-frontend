@@ -1,8 +1,8 @@
 import { useId } from "react";
 import { handleSubmit } from "../../utils/form-helpers";
+import { ModalWrapper } from "../ModalWrapper";
 import { FundForm } from "./FundForm";
 import { FundFormFooter } from "./FundFormFooter";
-import { FundModalWrapper } from "./FundModalWrapper";
 
 interface CreateFundModalProps {
   isOpen: boolean;
@@ -16,7 +16,8 @@ export const CreateFundModal = ({
   const formId = useId();
 
   return (
-    <FundModalWrapper
+    <ModalWrapper
+      title="Nuevo fondo"
       isOpen={isOpen}
       onOpenChange={onOpenChange}
       endContent={(onClose) => (
@@ -24,6 +25,6 @@ export const CreateFundModal = ({
       )}
     >
       <FundForm formId={formId} onSubmit={handleSubmit} />
-    </FundModalWrapper>
+    </ModalWrapper>
   );
 };
