@@ -3,9 +3,10 @@ import { Select, SelectItem } from "@heroui/select";
 import { ICONS_FUND_TYPE } from "../../constants";
 import type { SharedSelection } from "@heroui/system";
 import { useState } from "react";
+import type { FieldProps } from "../../types";
 
-export const FieldIcon = () => {
-  const [icon, setIcon] = useState("icon-payments");
+export const FieldIcon = ({ value = "icon-payments" }: FieldProps) => {
+  const [icon, setIcon] = useState(value);
 
   const handleSelectionChange = (key: SharedSelection) => {
     if (!key.currentKey) return;
@@ -19,7 +20,7 @@ export const FieldIcon = () => {
       placeholder="Selecciona un icono"
       name="icon"
       variant="bordered"
-      defaultSelectedKeys={["icon-payments"]}
+      defaultSelectedKeys={[value]}
       startContent={<Icon id={icon} size="sm" />}
       items={ICONS_FUND_TYPE}
       onSelectionChange={handleSelectionChange}

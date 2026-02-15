@@ -1,7 +1,12 @@
 import Icon from "@/components/Icon";
 import { NumberInput } from "@heroui/number-input";
 
-export const FieldAmount = () => {
+interface CurrencySelectProps {
+  defaultCurrency?: "MXN" | "USD" | "EUR" | "BRL" | "CLP" | "COP";
+  readonly?: boolean;
+}
+
+export const FieldAmount = (props: CurrencySelectProps) => {
   return (
     <NumberInput
       name="amount"
@@ -14,13 +19,16 @@ export const FieldAmount = () => {
       startContent={<Icon id="icon-dollar" size="sm" />}
       variant="bordered"
       errorMessage="El monto inicial es obligatorio y debe ser un número positivo"
-      endContent={<CurrencySelect />}
+      endContent={<CurrencySelect {...props} />}
       isRequired
     />
   );
 };
 
-const CurrencySelect = () => {
+const CurrencySelect = ({
+  defaultCurrency = "MXN",
+  readonly,
+}: CurrencySelectProps) => {
   return (
     <div className="flex items-center">
       <label className="sr-only" htmlFor="currency">
@@ -28,8 +36,9 @@ const CurrencySelect = () => {
       </label>
       <select
         aria-label="Select currency"
+        disabled={readonly}
         className="outline-solid outline-transparent border-0 bg-transparent text-default-400 text-small"
-        defaultValue="USD"
+        defaultValue={defaultCurrency}
         id="currency"
         name="currency"
       >

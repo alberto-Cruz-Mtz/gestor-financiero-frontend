@@ -1,11 +1,13 @@
 import Icon from "@/components/Icon";
 import { Input } from "@heroui/input";
+import type { FieldProps } from "../../types";
 
-export const FieldName = () => {
+export const FieldName = ({ value }: FieldProps) => {
   return (
     <Input
       name="name"
       label="Nombre"
+      defaultValue={value}
       labelPlacement="outside-top"
       placeholder="Nombre del fondo"
       description="Ej: Beca, Ahorros, Salario, etc."
